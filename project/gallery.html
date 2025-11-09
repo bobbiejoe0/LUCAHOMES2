@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - RevelationSpa | Spa & Beauty Gallery Lagos</title>
+    <meta name="description" content="View our beautiful spa facilities, treatments, and transformations at RevelationSpa Lagos. See our work and luxurious environment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>RevelationSpa</h2>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-btn" aria-label="Shopping cart">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="auth-btn" id="auth-btn">Login</button>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Take a look inside our tranquil space and see our beautiful transformations</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="spa">
+                    <img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Luxury spa treatment room" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Spa Treatment Room</h3>
+                        <p>Luxurious and serene treatment spaces</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Relaxation area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Relaxation Area</h3>
+                        <p>Peaceful spaces for ultimate relaxation</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3985357/pexels-photo-3985357.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Massage therapy session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Massage Therapy</h3>
+                        <p>Professional massage treatments</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3997973/pexels-photo-3997973.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Facial treatment" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Facial Treatment</h3>
+                        <p>Rejuvenating facial therapies</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="products">
+                    <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Premium spa products" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Premium Products</h3>
+                        <p>High-quality beauty and spa products</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.pexels.com/photos/3985327/pexels-photo-3985327.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Reception area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Reception Area</h3>
+                        <p>Welcoming and elegant entrance</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hair">
+                    <img src="https://images.pexels.com/photos/3993212/pexels-photo-3993212.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Hair styling session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Hair Styling</h3>
+                        <p>Professional hair styling and treatments</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hair">
+                    <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Hair braiding service" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Hair Braiding</h3>
+                        <p>Expert braiding and protective styles</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="spa">
+                    <img src="https://images.pexels.com/photos/3985357/pexels-photo-3985357.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Aromatherapy session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Aromatherapy</h3>
+                        <p>Essential oil treatments and relaxation</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Manicure and pedicure" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Nail Care</h3>
+                        <p>Professional manicure and pedicure services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="gallery-categories">
+        <div class="container">
+            <h2 class="section-title">Explore Our Services</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=400&h=300" 
+                         alt="Spa treatments" loading="lazy">
+                    <div class="category-content">
+                        <h3>Spa Treatments</h3>
+                        <p>Indulge in our luxurious spa treatments designed to rejuvenate your body and mind.</p>
+                        <a href="services.html" class="btn-outline">View Spa Services</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="https://images.pexels.com/photos/3993212/pexels-photo-3993212.jpeg?auto=compress&cs=tinysrgb&w=400&h=300" 
+                         alt="Hair services" loading="lazy">
+                    <div class="category-content">
+                        <h3>Hair Services</h3>
+                        <p>Professional hair styling, braiding, and treatments by our expert stylists.</p>
+                        <a href="services.html" class="btn-outline">View Hair Services</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=400&h=300" 
+                         alt="Beauty products" loading="lazy">
+                    <div class="category-content">
+                        <h3>Beauty Products</h3>
+                        <p>Premium hair and beauty products to maintain your look at home.</p>
+                        <a href="products.html" class="btn-outline">Shop Products</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-image">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <div class="lightbox-nav">
+            <button class="lightbox-prev" id="lightbox-prev">❮</button>
+            <button class="lightbox-next" id="lightbox-next">❯</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RevelationSpa</h3>
+                    <p>Lagos' premier destination for luxury spa treatments and professional haircare services.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/revelationspang" target="_blank" aria-label="Instagram">📷</a>
+                        <a href="https://wa.me/2349123456789" target="_blank" aria-label="WhatsApp">💬</a>
+                        <a href="mailto:info@revelationspa.com" aria-label="Email">✉️</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Spa Road, Lekki, Lagos</p>
+                    <p>📞 +234 912 345 6789</p>
+                    <p>✉️ info@revelationspa.com</p>
+                    <p>🕒 Mon-Sat: 9AM-6PM</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and beauty tips</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 RevelationSpa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Buttons -->
+    <div class="mobile-sticky-buttons">
+        <button class="sticky-book" onclick="window.location.href='services.html'">Book Now</button>
+        <button class="sticky-cart" id="mobile-cart-btn">
+            <span>🛒</span>
+            <span class="cart-count">0</span>
+        </button>
+    </div>
+
+    <!-- Include modals from main page -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="register">Register</button>
+                </div>
+                
+                <form id="login-form" class="auth-form active">
+                    <h3>Welcome Back</h3>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                
+                <form id="register-form" class="auth-form">
+                    <h3>Create Account</h3>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Phone (+234)" pattern="\+234[0-9]{10}" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="cart-container">
+                <h3>Shopping Cart</h3>
+                <div id="cart-items"></div>
+                <div class="cart-total">
+                    <strong>Total: ₦<span id="cart-total">0</span></strong>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn-secondary" id="clear-cart">Clear Cart</button>
+                    <button class="btn-primary" id="checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+/* Import project fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Project-inspired theme variables */
+:root {
+  --primary-color: #667eea;
+  --primary-dark: #5a67d8;
+  --secondary-color: #ed8936;
+  --secondary-light: #fbb6ce;
+  --accent-color: #38b2ac;
+  --text-dark: #1a202c;
+  --text-light: #4a5568;
+  --background-light: #f7fafc;
+  --white: #ffffff;
+  --border-color: #e2e8f0;
+  --success-color: #48bb78;
+  --warning-color: #ed8936;
+  --error-color: #f56565;
+}
+
+/* Base typography matching project aesthetics */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Montserrat', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-color: var(--background-light);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-dark);
+  }
+}
+
+/* Utility classes inspired by project theme */
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-full text-white shadow transition-colors;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  }
+  .btn-primary:hover { filter: brightness(1.05); }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-md border border-[var(--border-color)];
+  }
+
+  .section-title {
+    @apply text-center font-bold;
+    color: var(--text-dark);
+  }
+
+  .section-subtitle {
+    @apply text-center;
+    color: var(--primary-color);
+  }
+}

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - RevelationSpa | Premium Spa & Haircare Lagos</title>
+    <meta name="description" content="Discover our luxury spa services including massages, facials, hair treatments, and beauty services in Lagos, Nigeria.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>RevelationSpa</h2>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-btn" aria-label="Shopping cart">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="auth-btn" id="auth-btn">Login</button>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Indulge in our premium spa and beauty treatments</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3997973/pexels-photo-3997973.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Deep tissue massage" loading="lazy">
+                    <div class="service-content">
+                        <h3>Deep Tissue Massage</h3>
+                        <div class="service-meta">
+                            <span class="price">₦15,000</span>
+                            <span class="duration">60 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        </div>
+                        <p>Relieves stress and muscle tension with firm pressure techniques. Perfect for those with chronic pain or tight muscles.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Tolu:</strong> "Loved the massage! Best I've had in Lagos!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Ada:</strong> "So relaxing and professional service." ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Kemi:</strong> "Amazing deep tissue work!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Deep Tissue Massage" data-price="15000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3985357/pexels-photo-3985357.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Facial glow treatment" loading="lazy">
+                    <div class="service-content">
+                        <h3>Facial Glow</h3>
+                        <div class="service-meta">
+                            <span class="price">₦10,000</span>
+                            <span class="duration">45 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                        </div>
+                        <p>Brightens skin with natural oils and premium skincare products. Leaves your face radiant and refreshed.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Funmi:</strong> "My skin has never looked better!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Bisi:</strong> "Glowing skin for days!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Yemi:</strong> "Natural glow is incredible!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Facial Glow" data-price="10000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Hair braiding service" loading="lazy">
+                    <div class="service-content">
+                        <h3>Hair Braiding</h3>
+                        <div class="service-meta">
+                            <span class="price">₦8,000</span>
+                            <span class="duration">120 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        </div>
+                        <p>Custom braids with authentic African styles. Our expert stylists create beautiful, long-lasting braided hairstyles.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Chioma:</strong> "Perfect braids every time!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Ngozi:</strong> "Love my new braided style!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Amara:</strong> "Best braiding in Lagos!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Hair Braiding" data-price="8000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3985327/pexels-photo-3985327.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Manicure service" loading="lazy">
+                    <div class="service-content">
+                        <h3>Manicure</h3>
+                        <div class="service-meta">
+                            <span class="price">₦5,000</span>
+                            <span class="duration">30 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+                        </div>
+                        <p>Glossy nails with vibrant polish colors. Professional nail care that keeps your hands looking elegant.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Sade:</strong> "Perfect nails every visit!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Dupe:</strong> "Love the polish selection!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Temi:</strong> "Long-lasting manicure!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Manicure" data-price="5000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Pedicure service" loading="lazy">
+                    <div class="service-content">
+                        <h3>Pedicure</h3>
+                        <div class="service-meta">
+                            <span class="price">₦6,000</span>
+                            <span class="duration">45 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                        </div>
+                        <p>Soothes feet with spa-grade care and relaxing treatments. Complete foot care for ultimate comfort.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Folake:</strong> "My feet feel amazing!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Ola:</strong> "So relaxing and thorough!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Kike:</strong> "Best pedicure in town!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Pedicure" data-price="6000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Hot oil scalp treatment" loading="lazy">
+                    <div class="service-content">
+                        <h3>Hot Oil Scalp Treatment</h3>
+                        <div class="service-meta">
+                            <span class="price">₦7,000</span>
+                            <span class="duration">30 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        </div>
+                        <p>Nourishes hair follicles with premium oils. Promotes healthy hair growth and scalp wellness.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Bukky:</strong> "Hair feels so healthy now!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Tope:</strong> "Amazing scalp treatment!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Shade:</strong> "My hair is growing faster!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Hot Oil Scalp Treatment" data-price="7000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Body scrub treatment" loading="lazy">
+                    <div class="service-content">
+                        <h3>Body Scrub</h3>
+                        <div class="service-meta">
+                            <span class="price">₦12,000</span>
+                            <span class="duration">60 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                        </div>
+                        <p>Exfoliates for silky smooth skin using natural ingredients. Removes dead skin cells for a radiant glow.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Lola:</strong> "Skin feels like silk!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Mimi:</strong> "Best body treatment ever!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Dami:</strong> "So smooth and glowing!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Body Scrub" data-price="12000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3985357/pexels-photo-3985357.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Aromatherapy massage" loading="lazy">
+                    <div class="service-content">
+                        <h3>Aromatherapy Massage</h3>
+                        <div class="service-meta">
+                            <span class="price">₦18,000</span>
+                            <span class="duration">75 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        </div>
+                        <p>Relax with essential oils and therapeutic massage techniques. Ultimate stress relief and mental wellness.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Ife:</strong> "Pure bliss and relaxation!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Joke:</strong> "The oils smell amazing!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Remi:</strong> "Best massage experience!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Aromatherapy Massage" data-price="18000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3993212/pexels-photo-3993212.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Hair coloring service" loading="lazy">
+                    <div class="service-content">
+                        <h3>Hair Coloring</h3>
+                        <div class="service-meta">
+                            <span class="price">₦10,000</span>
+                            <span class="duration">90 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+                        </div>
+                        <p>Vibrant, long-lasting color with premium hair dyes. Professional coloring for stunning hair transformations.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Tosin:</strong> "Love my new hair color!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Bola:</strong> "Color lasted for months!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Nike:</strong> "Perfect color match!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Hair Coloring" data-price="10000">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Service 10 -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=300&h=300" 
+                         alt="Waxing service" loading="lazy">
+                    <div class="service-content">
+                        <h3>Waxing</h3>
+                        <div class="service-meta">
+                            <span class="price">₦6,000</span>
+                            <span class="duration">30 minutes</span>
+                            <div class="rating">⭐⭐⭐⭐⭐ (4.6)</div>
+                        </div>
+                        <p>Smooth skin with gentle wax treatments. Professional hair removal for long-lasting smoothness.</p>
+                        <div class="service-reviews">
+                            <div class="review">
+                                <strong>Gina:</strong> "Quick and professional!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Titi:</strong> "Gentle waxing technique!" ⭐⭐⭐⭐⭐
+                            </div>
+                            <div class="review">
+                                <strong>Wumi:</strong> "Smooth skin for weeks!" ⭐⭐⭐⭐⭐
+                            </div>
+                        </div>
+                        <button class="btn-primary book-service" data-service="Waxing" data-price="6000">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="booking-container">
+                <h3>Book Your Appointment</h3>
+                <form id="booking-form" class="booking-form">
+                    <div class="form-group">
+                        <label for="service-select">Service</label>
+                        <select id="service-select" required>
+                            <option value="">Select a Service</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-date">Date</label>
+                            <input type="date" id="booking-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-time">Time</label>
+                            <select id="booking-time" required>
+                                <option value="">Select Time</option>
+                                <option value="09:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="17:00">5:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="client-name">Full Name</label>
+                        <input type="text" id="client-name" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="client-email">Email</label>
+                            <input type="email" id="client-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="client-phone">Phone</label>
+                            <input type="tel" id="client-phone" placeholder="+234" pattern="\+234[0-9]{10}" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="booking-notes">Additional Notes (Optional)</label>
+                        <textarea id="booking-notes" rows="3" placeholder="Any special requests or notes..."></textarea>
+                    </div>
+                    
+                    <div class="payment-options">
+                        <h4>Payment Method</h4>
+                        <div class="payment-choice">
+                            <label>
+                                <input type="radio" name="payment" value="online" checked>
+                                <span>Pay Online (Flutterwave)</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="payment" value="arrival">
+                                <span>Pay on Arrival</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-total">
+                        <strong>Total: ₦<span id="booking-total">0</span></strong>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">
+                        <span class="btn-text">Confirm Booking</span>
+                        <span class="loading-spinner" style="display: none;">⏳</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RevelationSpa</h3>
+                    <p>Lagos' premier destination for luxury spa treatments and professional haircare services.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/revelationspang" target="_blank" aria-label="Instagram">📷</a>
+                        <a href="https://wa.me/2349123456789" target="_blank" aria-label="WhatsApp">💬</a>
+                        <a href="mailto:info@revelationspa.com" aria-label="Email">✉️</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Spa Road, Lekki, Lagos</p>
+                    <p>📞 +234 912 345 6789</p>
+                    <p>✉️ info@revelationspa.com</p>
+                    <p>🕒 Mon-Sat: 9AM-6PM</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and beauty tips</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 RevelationSpa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Buttons -->
+    <div class="mobile-sticky-buttons">
+        <button class="sticky-book" onclick="window.location.href='services.html'">Book Now</button>
+        <button class="sticky-cart" id="mobile-cart-btn">
+            <span>🛒</span>
+            <span class="cart-count">0</span>
+        </button>
+    </div>
+
+    <!-- Include modals from main page -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="register">Register</button>
+                </div>
+                
+                <form id="login-form" class="auth-form active">
+                    <h3>Welcome Back</h3>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                
+                <form id="register-form" class="auth-form">
+                    <h3>Create Account</h3>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Phone (+234)" pattern="\+234[0-9]{10}" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="cart-container">
+                <h3>Shopping Cart</h3>
+                <div id="cart-items"></div>
+                <div class="cart-total">
+                    <strong>Total: ₦<span id="cart-total">0</span></strong>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn-secondary" id="clear-cart">Clear Cart</button>
+                    <button class="btn-primary" id="checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - RevelationSpa | Premium Hair & Beauty Products Lagos</title>
+    <meta name="description" content="Shop premium hair and beauty products including wigs, creams, treatments, and more at RevelationSpa Lagos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>RevelationSpa</h2>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="products.html" class="nav-link active">Products</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-btn" aria-label="Shopping cart">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="auth-btn" id="auth-btn">Login</button>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Premium hair and beauty products for the modern Nigerian woman</p>
+        </div>
+    </section>
+
+    <!-- Product Filters -->
+    <section class="product-filters">
+        <div class="container">
+            <div class="filter-container">
+                <label for="category-filter">Filter by Category:</label>
+                <select id="category-filter">
+                    <option value="all">All Products</option>
+                    <option value="wigs">Wigs</option>
+                    <option value="creams">Creams & Lotions</option>
+                    <option value="treatments">Hair Treatments</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="wigs">
+                    <img src="https://images.pexels.com/photos/3993212/pexels-photo-3993212.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Kinky curly wig" loading="lazy">
+                    <div class="product-content">
+                        <h3>Kinky Curly Wig</h3>
+                        <p class="price">₦25,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                        <p class="product-description">100% human hair, heat-resistant and natural-looking kinky curly texture perfect for any occasion.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="kinky-curly-wig">View Details</button>
+                            <button class="add-to-cart" data-product="Kinky Curly Wig" data-price="25000" data-category="wigs">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="wigs">
+                    <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Lace front wig" loading="lazy">
+                    <div class="product-content">
+                        <h3>Lace-Front Wig</h3>
+                        <p class="price">₦30,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        <p class="product-description">Natural look with easy styling. Premium lace-front construction for seamless hairline appearance.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="lace-front-wig">View Details</button>
+                            <button class="add-to-cart" data-product="Lace-Front Wig" data-price="30000" data-category="wigs">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="creams">
+                    <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Shea butter cream" loading="lazy">
+                    <div class="product-content">
+                        <h3>Shea Butter Cream</h3>
+                        <p class="price">₦8,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        <p class="product-description">Moisturizes hair and skin with pure African shea butter. Rich, nourishing formula for daily use.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="shea-butter-cream">View Details</button>
+                            <button class="add-to-cart" data-product="Shea Butter Cream" data-price="8000" data-category="creams">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3985327/pexels-photo-3985327.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Hair growth serum" loading="lazy">
+                    <div class="product-content">
+                        <h3>Hair Growth Serum</h3>
+                        <p class="price">₦12,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+                        <p class="product-description">Boosts hair growth with argan oil and natural extracts. Strengthens follicles for healthier hair.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="hair-growth-serum">View Details</button>
+                            <button class="add-to-cart" data-product="Hair Growth Serum" data-price="12000" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Relaxer kit" loading="lazy">
+                    <div class="product-content">
+                        <h3>Relaxer Kit</h3>
+                        <p class="price">₦6,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.6)</div>
+                        <p class="product-description">Smoothens hair safely with gentle formula. Professional-grade relaxer for salon-quality results at home.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="relaxer-kit">View Details</button>
+                            <button class="add-to-cart" data-product="Relaxer Kit" data-price="6000" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3985357/pexels-photo-3985357.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Braiding gel" loading="lazy">
+                    <div class="product-content">
+                        <h3>Braiding Gel</h3>
+                        <p class="price">₦4,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                        <p class="product-description">Holds braids without residue. Strong hold formula that keeps styles fresh and neat all day.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="braiding-gel">View Details</button>
+                            <button class="add-to-cart" data-product="Braiding Gel" data-price="4000" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3997973/pexels-photo-3997973.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Coconut oil spray" loading="lazy">
+                    <div class="product-content">
+                        <h3>Coconut Oil Spray</h3>
+                        <p class="price">₦5,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+                        <p class="product-description">Adds shine to hair with pure coconut oil. Lightweight formula that doesn't weigh hair down.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="coconut-oil-spray">View Details</button>
+                            <button class="add-to-cart" data-product="Coconut Oil Spray" data-price="5000" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Anti-dandruff shampoo" loading="lazy">
+                    <div class="product-content">
+                        <h3>Anti-Dandruff Shampoo</h3>
+                        <p class="price">₦7,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.6)</div>
+                        <p class="product-description">Soothes scalp and eliminates dandruff. Specially formulated for Lagos climate and water conditions.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="anti-dandruff-shampoo">View Details</button>
+                            <button class="add-to-cart" data-product="Anti-Dandruff Shampoo" data-price="7000" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Hair mask" loading="lazy">
+                    <div class="product-content">
+                        <h3>Hair Mask</h3>
+                        <p class="price">₦9,000</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                        <p class="product-description">Deep conditions for soft hair with intensive repair formula. Weekly treatment for damaged hair.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="hair-mask">View Details</button>
+                            <button class="add-to-cart" data-product="Hair Mask" data-price="9000" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card" data-category="treatments">
+                    <img src="https://images.pexels.com/photos/3985327/pexels-photo-3985327.jpeg?auto=compress&cs=tinysrgb&w=200&h=200" 
+                         alt="Edge control gel" loading="lazy">
+                    <div class="product-content">
+                        <h3>Edge Control Gel</h3>
+                        <p class="price">₦4,500</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                        <p class="product-description">Sleeks edges for perfect styles. Strong hold formula that tames flyaways and creates smooth edges.</p>
+                        <div class="product-actions">
+                            <button class="btn-outline view-details" data-product="edge-control-gel">View Details</button>
+                            <button class="add-to-cart" data-product="Edge Control Gel" data-price="4500" data-category="treatments">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="product-details" id="product-details">
+                <!-- Product details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RevelationSpa</h3>
+                    <p>Lagos' premier destination for luxury spa treatments and professional haircare services.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/revelationspang" target="_blank" aria-label="Instagram">📷</a>
+                        <a href="https://wa.me/2349123456789" target="_blank" aria-label="WhatsApp">💬</a>
+                        <a href="mailto:info@revelationspa.com" aria-label="Email">✉️</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Spa Road, Lekki, Lagos</p>
+                    <p>📞 +234 912 345 6789</p>
+                    <p>✉️ info@revelationspa.com</p>
+                    <p>🕒 Mon-Sat: 9AM-6PM</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and beauty tips</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 RevelationSpa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Buttons -->
+    <div class="mobile-sticky-buttons">
+        <button class="sticky-book" onclick="window.location.href='services.html'">Book Now</button>
+        <button class="sticky-cart" id="mobile-cart-btn">
+            <span>🛒</span>
+            <span class="cart-count">0</span>
+        </button>
+    </div>
+
+    <!-- Include modals from main page -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="register">Register</button>
+                </div>
+                
+                <form id="login-form" class="auth-form active">
+                    <h3>Welcome Back</h3>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                
+                <form id="register-form" class="auth-form">
+                    <h3>Create Account</h3>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Phone (+234)" pattern="\+234[0-9]{10}" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="cart-container">
+                <h3>Shopping Cart</h3>
+                <div id="cart-items"></div>
+                <div class="cart-total">
+                    <strong>Total: ₦<span id="cart-total">0</span></strong>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn-secondary" id="clear-cart">Clear Cart</button>
+                    <button class="btn-primary" id="checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

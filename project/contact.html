@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - RevelationSpa | Get in Touch Lagos</title>
+    <meta name="description" content="Contact RevelationSpa Lagos for bookings, inquiries, and information. Visit our Lekki location or reach us via phone, email, or WhatsApp.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>RevelationSpa</h2>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-btn" aria-label="Shopping cart">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="auth-btn" id="auth-btn">Login</button>
+                <button class="book-btn">Book Now</button>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Ready to experience ultimate relaxation and beauty transformation?</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2 class="section-title">Visit Our Spa</h2>
+                    <p class="section-subtitle">We're here to serve you</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>123 Spa Road, Lekki Phase 1<br>Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>+234 912 345 6789</p>
+                                <p>+234 803 123 4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@revelationspa.com</p>
+                                <p>bookings@revelationspa.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-text">
+                                <h4>Opening Hours</h4>
+                                <p>Monday - Saturday: 9:00 AM - 6:00 PM<br>
+                                Sunday: 11:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-text">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/2349123456789?text=Hi,%20I'm%20interested%20in%20RevelationSpa!" 
+                                   target="_blank" class="whatsapp-link">
+                                   Chat with us on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://instagram.com/revelationspang" target="_blank" aria-label="Instagram">
+                                📷 @RevelationSpaNG
+                            </a>
+                            <a href="https://facebook.com/revelationspang" target="_blank" aria-label="Facebook">
+                                📘 RevelationSpa Lagos
+                            </a>
+                            <a href="https://twitter.com/revelationspang" target="_blank" aria-label="Twitter">
+                                🐦 @RevelationSpaNG
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2 class="section-title">Send Us a Message</h2>
+                    <p class="section-subtitle">We'd love to hear from you</p>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name *</label>
+                                <input type="text" id="contact-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email *</label>
+                                <input type="email" id="contact-email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-phone">Phone</label>
+                                <input type="tel" id="contact-phone" name="phone" placeholder="+234">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Subject</label>
+                                <select id="contact-subject" name="subject">
+                                    <option value="">Select a subject</option>
+                                    <option value="booking">Booking Inquiry</option>
+                                    <option value="services">Services Information</option>
+                                    <option value="products">Product Inquiry</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="6" 
+                                      placeholder="Tell us how we can help you..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter-signup" name="newsletter">
+                                <span class="checkmark"></span>
+                                Subscribe to our newsletter for exclusive offers and beauty tips
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <span class="btn-text">Send Message</span>
+                            <span class="loading-spinner" style="display: none;">⏳</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Find Us</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <h3>📍 RevelationSpa Location</h3>
+                        <p>123 Spa Road, Lekki Phase 1, Lagos</p>
+                        <p>Easily accessible from Victoria Island, Ikoyi, and Ajah</p>
+                        <div class="map-actions">
+                            <a href="https://maps.google.com/?q=123+Spa+Road+Lekki+Lagos" 
+                               target="_blank" class="btn-outline">
+                               Get Directions
+                            </a>
+                            <a href="tel:+2349123456789" class="btn-primary">
+                               Call Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>Do I need to book in advance?</h4>
+                    <p>Yes, we recommend booking in advance to ensure availability, especially for weekend appointments and popular services.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>What payment methods do you accept?</h4>
+                    <p>We accept cash, bank transfers, card payments, and mobile money. Online payments can be made through Flutterwave.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Do you offer group bookings?</h4>
+                    <p>Yes! We offer special packages for bridal parties, birthday celebrations, and corporate events. Contact us for custom pricing.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>What should I bring to my appointment?</h4>
+                    <p>Just bring yourself! We provide all necessary items including robes, towels, and slippers for your comfort.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Can I cancel or reschedule my appointment?</h4>
+                    <p>Yes, you can cancel or reschedule up to 24 hours before your appointment without any charges.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Do you offer home services?</h4>
+                    <p>We offer select mobile services for special occasions. Contact us to discuss availability and pricing for your location.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RevelationSpa</h3>
+                    <p>Lagos' premier destination for luxury spa treatments and professional haircare services.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/revelationspang" target="_blank" aria-label="Instagram">📷</a>
+                        <a href="https://wa.me/2349123456789" target="_blank" aria-label="WhatsApp">💬</a>
+                        <a href="mailto:info@revelationspa.com" aria-label="Email">✉️</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Spa Road, Lekki, Lagos</p>
+                    <p>📞 +234 912 345 6789</p>
+                    <p>✉️ info@revelationspa.com</p>
+                    <p>🕒 Mon-Sat: 9AM-6PM</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and beauty tips</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 RevelationSpa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Buttons -->
+    <div class="mobile-sticky-buttons">
+        <button class="sticky-book" onclick="window.location.href='services.html'">Book Now</button>
+        <button class="sticky-cart" id="mobile-cart-btn">
+            <span>🛒</span>
+            <span class="cart-count">0</span>
+        </button>
+    </div>
+
+    <!-- Include modals from main page -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="register">Register</button>
+                </div>
+                
+                <form id="login-form" class="auth-form active">
+                    <h3>Welcome Back</h3>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                
+                <form id="register-form" class="auth-form">
+                    <h3>Create Account</h3>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Phone (+234)" pattern="\+234[0-9]{10}" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="cart-container">
+                <h3>Shopping Cart</h3>
+                <div id="cart-items"></div>
+                <div class="cart-total">
+                    <strong>Total: ₦<span id="cart-total">0</span></strong>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn-secondary" id="clear-cart">Clear Cart</button>
+                    <button class="btn-primary" id="checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
