@@ -1,0 +1,71 @@
+{
+  "apartment": {
+    "images": [
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-42.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-43 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-43 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-43.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-44 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-44 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-44.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-45 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-45.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-46 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-46 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-46.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-47 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-47 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-47.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-48 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-48 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-48.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-49 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-49 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-49 4.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-49.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-50 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-50 3.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-50.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-51 2.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-51.jpg",
+      "/luca-testing/apartment/PHOTO-2025-10-05-14-14-54.jpg"
+    ],
+    "videos": [
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-13-31.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-13-32 2.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-13-32.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-42 2.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-42.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-51.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-52 2.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-52 3.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-52.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-53 2.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-53 3.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-53.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-54 2.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-54.mp4",
+      "/luca-testing/apartment/VIDEO-2025-10-05-14-14-55.mp4"
+    ]
+  },
+  "beach house": {
+    "images": [],
+    "videos": []
+  },
+  "boat": {
+    "images": [],
+    "videos": []
+  },
+  "building and selling": {
+    "images": [],
+    "videos": []
+  },
+  "cars": {
+    "images": [],
+    "videos": []
+  },
+  "furniture": {
+    "images": [],
+    "videos": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "dist" }
+    },
+    { "src": "api/**/*.ts", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/properties/([^/]+)", "dest": "/api/properties/[id].ts?id=$1" },
+    { "src": "/api/reviews/([^/]+)", "dest": "/api/reviews/[id].ts?id=$1" },
+    { "src": "/api/users/([^/]+)", "dest": "/api/users/[id].ts?id=$1" },
+    { "src": "/api/bookings/([^/]+)", "dest": "/api/bookings/[id].ts?id=$1" },
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ],
+  "env": {
+    "MONGODB_URI": "mongodb+srv://Luca_homes:Luca_homes123@cluster0.mb2h1i9.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+    "MONGODB_DB_NAME": "Luca_homes",
+    "VITE_SUPABASE_URL": "https://vrmbtwqpumaxytpgpodr.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZybWJ0d3FwdW1heHl0cGdwb2RyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk2NzAxNzksImV4cCI6MjA3NTI0NjE3OX0.lWlY0oPfrv48dpQH1xhpZfbBylcR-AfBavSGsWfiqYs",
+    "BLOB_READ_WRITE_TOKEN": "vercel_blob_rw_ZQW428bG1mVrtyF9_mmprxxdnurUMucN2WDQgOu6gf6mPnJ",
+    "VITE_ENABLE_DEMO_AUTH": "true",
+    "VITE_DEMO_EMAIL": "admin@lucahomes.com",
+    "VITE_DEMO_PASSWORD": "admin123"
+  }
+}
